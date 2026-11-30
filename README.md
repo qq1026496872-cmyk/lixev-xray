@@ -53,3 +53,4 @@
 
 - 密钥/UUID/密码只放 `params.env` 与 `nodes.yaml`，不要进公开仓库的 README。
 - 换平台先看该平台的部署入口（Docker 还是 Node.js、要不要绑卡、有没有代理/VPN 禁令），再套舰队包，不要只看公开页。
+<!-- redeploy 2026-12-01 -->
